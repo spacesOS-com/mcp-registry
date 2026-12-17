@@ -1,0 +1,24 @@
+name: spaces
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - communication
+    - messaging
+    - instagram
+    - whatsapp
+    - linkedin
+    - remote
+about:
+  title: Spaces by SpacesOS
+  description: Read and answer Instagram, WhatsApp, LinkedIn and Messenger chats from any AI agent.
+  icon: https://www.spacesos.com/logo.svg
+remote:
+  transport_type: streamable-http
+  url: https://api.spacesos.com/mcp
+oauth:
+  - provider: spaces
+    secret: spaces.personal_access_token
+    env: SPACES_PERSONAL_ACCESS_TOKEN
